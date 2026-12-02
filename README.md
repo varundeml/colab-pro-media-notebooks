@@ -26,6 +26,7 @@ Welcome to my collection of Google Colab and Kaggle notebooks for various AI too
 | **MiniMax H3 + Open-H3 Regenerate 2K (Kaggle)** | Synchronized video & 32 kHz stereo audio generation paired with NVIDIA Open-H3-Regenerate-2K latent diffusion upscaler for sharp 720p/1080p/2K video enhancement in 2-3 steps. Optimized for Kaggle GPU T4 x2. | [<img src="images/open-in-kaggle.svg" width="133" height="42" alt="Open in Kaggle"/>](https://www.kaggle.com/code/unlockbulk/minimax-h3-open-h3-regenerate-2k)<br>[<img src="images/btn-youtube.svg" width="133" height="36" alt="Video Tutorial"/>](https://youtu.be/T98RBlMNwhY) |
 | **FlashVSR+ - Video Upscaler (Kaggle)** | One-step diffusion video upscaling to 720p, 1080p, or 1440p using FlashVSR+ Turbo & Base (1.3B DiT) with interactive before/after player. Optimized for Kaggle GPU T4 x2. | [<img src="images/open-in-kaggle.svg" width="133" height="42" alt="Open in Kaggle"/>](https://www.kaggle.com/code/unlockbulk/flashvsr-video-upscaler)<br>[<img src="images/btn-youtube.svg" width="133" height="36" alt="Video Tutorial"/>](https://youtu.be/e1sJ78nHLDM) |
 | **DramaBox - Expressive TTS (Kaggle)** | Emotional dialogue, laughter, whispers, and instant voice cloning powered by Resemble AI DramaBox (LTX audio DiT + Gemma-3 12B) with dual GPU parallel denoising. Optimized for Kaggle GPU T4 x2. | [<img src="images/open-in-kaggle.svg" width="133" height="42" alt="Open in Kaggle"/>](https://www.kaggle.com/code/unlockbulk/dramabox-expressive-tts)<br>[<img src="images/btn-youtube.svg" width="133" height="36" alt="Video Tutorial"/>](https://youtu.be/x-zW7KOPux8) |
+| **MiniMax H3 Turbo - INT8 Video & Audio Generator (Colab H100/A100)** | 20B foundation model generating synchronized 24 fps video & 32 kHz stereo audio from text, images, first/last frames, or subject/voice references via 4-step PDMD/DMAD distillation, native BF16 FlashAttention SDPA & single-GPU INT8 Tensor Core DiT. Requires Colab **H100** or **A100** GPU. | [<img src="images/open-in-colab.svg" width="133" height="42" alt="Open in Colab"/>](https://colab.research.google.com/github/TeamAIQ/Colab-notebooks/blob/main/notebooks/MiniMax_H3_Turbo_INT8_Video_Audio_Colab_by_AIQUEST.ipynb)<br>[<img src="images/btn-youtube.svg" width="133" height="36" alt="Video Tutorial"/>](https://youtu.be/rEjasJZq1t8) |
 | **MiniMax H3 Turbo - INT8 Video & Audio Generator (Kaggle)** | 20B foundation model generating synchronized video & 32 kHz stereo audio from text, images, or reference inputs via 4-step PDMD/DMAD distillation & INT8 tensor-parallel DiT. Optimized for Kaggle GPU T4 x2. | [<img src="images/open-in-kaggle.svg" width="133" height="42" alt="Open in Kaggle"/>](https://www.kaggle.com/code/unlockbulk/minimax-h3-turbo-int8-video-audio)<br>[<img src="images/btn-youtube.svg" width="133" height="36" alt="Video Tutorial"/>](https://youtu.be/rEjasJZq1t8) |
 | **Fish Audio S2.1 Pro Studio - Expressive Voice Cloning & TTS (Colab)** | Dual-autoregressive speech synthesis across 83+ languages with instant zero-shot voice cloning and paralinguistic emotion control. 100% free cloud API & CPU-friendly (no GPU required). | [<img src="images/open-in-colab.svg" width="133" height="42" alt="Open in Colab"/>](https://colab.research.google.com/github/TeamAIQ/Colab-notebooks/blob/main/notebooks/Fish_Audio_S2_1_Pro_by_AIQUEST.ipynb)<br>[<img src="images/btn-youtube.svg" width="133" height="36" alt="Video Tutorial"/>](https://youtu.be/6uL65heFF3c) |
 | **Qwen-Image 2.1 Uncensored - Create, Edit & Multi-Reference (Colab)** | High-speed text-to-image, instruction editing, multi-reference composition (up to 10 images), inpainting, outpainting & transparent PNGs via INT8 Tensor Cores. Optimized for Colab Free T4 GPU. | [<img src="images/open-in-colab.svg" width="133" height="42" alt="Open in Colab"/>](https://colab.research.google.com/github/TeamAIQ/Colab-notebooks/blob/main/notebooks/Qwen_Image_2_1_Uncensored_INT8_Colab_by_AIQUEST.ipynb)<br>[<img src="images/btn-facebook.svg" width="133" height="36" alt="Video Tutorial"/>](https://www.facebook.com/watch/?v=1838266880504190) |
@@ -57,13 +58,51 @@ Welcome to my collection of Google Colab and Kaggle notebooks for various AI too
 
 **Colab notebooks**
 1. Click **Open in Colab** next to the notebook.
-2. Connect to a GPU runtime: **Runtime → Change runtime type → T4 GPU**.
+2. Connect to the GPU runtime specified by the notebook (e.g., **T4 GPU** for free-tier notebooks, or **H100 / A100 GPU** for high-VRAM models such as MiniMax H3 Turbo).
 3. Run the cells in order.
 
 **Kaggle notebooks**
 1. Click **Open in Kaggle** next to the notebook, then click **Copy & Edit**.
 2. In the right panel, set **Session options → Accelerator → GPU T4 x2** and turn **Internet** on.
 3. Run the cells in order.
+
+### MiniMax H3 Turbo — Google Colab (H100 / A100) Edition
+
+[<img src="images/open-in-colab.svg" width="133" height="42" alt="Open in Colab"/>](https://colab.research.google.com/github/TeamAIQ/Colab-notebooks/blob/main/notebooks/MiniMax_H3_Turbo_INT8_Video_Audio_Colab_by_AIQUEST.ipynb)
+
+- **Notebook file:** [`notebooks/MiniMax_H3_Turbo_INT8_Video_Audio_Colab_by_AIQUEST.ipynb`](notebooks/MiniMax_H3_Turbo_INT8_Video_Audio_Colab_by_AIQUEST.ipynb)
+- **Recommended GPU:** Paid Google Colab **NVIDIA H100 (80 GB HBM3)** *(priority 1)* or **NVIDIA A100 (80 GB / 40 GB)** *(priority 2)*. Free-tier T4 / L4 GPUs (`SM < 8.0` or `< 38 GiB VRAM`) fail fast in Section 1 with a clear runtime-selection message.
+- **Expected VRAM Consumption (Analytical Breakdown from Checkpoint & Activation Sizes):**
+  - **H100 80 GB / A100 80 GB (`full_gpu` residency — zero CPU offloading):**
+    - Static GPU weights (`DiT + TokenRefiner 19.6 GiB` + `Distillation LoRA 1.3 GiB` + `Qwen3-VL-32B Q4_K_M GGUF 13.6 GiB` + `Video VAE INT8 2.6 GiB` + `Audio VAE FP32 0.6 GiB`): **~37.7 GiB** (`~36.4 GiB` for `H3_VARIANT = "fused"`)
+    - Estimated peak VRAM: **~39.0 GiB** (smoke test `512×288`, 39 frames), **~40.5 GiB** (`480p`, 5 s), **~42.0 GiB** (`720p`, 5 s), **~46.8 GiB** (`720p`, 15 s)
+  - **A100 40 GB (`te_handoff` residency — DiT + LoRA + Video VAE + Audio VAE 100% GPU-resident; Qwen3-VL-32B staged only during uncached prompt encoding):**
+    - Static GPU weights during denoising & VAE decode: **~24.1 GiB** (`~22.8 GiB` for `"fused"`)
+    - Estimated peak VRAM during uncached prompt encoding: **~30.5–31.5 GiB**
+    - Estimated peak VRAM during denoising / VAE decode: **~25.5 GiB** (smoke test), **~27.0 GiB** (`480p`, 5 s), **~28.5 GiB** (`720p`, 5 s), **~33.2 GiB** (`720p`, 15 s)
+- **Hardware Testing & Technical Verification Status:**
+  - **Live GPU runtime testing:** Live A100 and H100 hardware execution was **not** performed during this offline repository migration (no cloud A100/H100 GPU was attached to the build environment).
+  - **Concrete technical verification performed:**
+    - Inspected the pinned `comfy-kitchen==0.2.35` Linux `x86_64` binary (`comfy_kitchen/backends/cuda/_C.abi3.so`) and confirmed compiled CUDA cubins for **`sm_80` (Ampere / A100)** and **`sm_90a` (Hopper / H100)**, with `major >= 8` routing through fused ConvRot-256 activation quantization + CUTLASS INT8 Tensor Core GEMMs (`_C.cutlass_int8_dequant`) and a 32 MiB Hopper cuBLASLt workspace on `major >= 9`.
+    - Verified single-GPU `MiniMaxH3Model`, `QLinearInt8ConvRot`, `GGUFWeightTensor`, and native BF16 PyTorch FlashAttention SDPA (`major >= 8`) against the pinned `Wan2GP` commit (`b8b18f8114`).
+    - Validated `.ipynb` nbformat v4 JSON, sequential AST compilation & nested-scope symbol resolution across all 17 sections, and byte-for-byte parity of the multimodal H3 prompt builder across all conditioning modes.
+- **Setup Instructions:**
+  1. Open [`MiniMax_H3_Turbo_INT8_Video_Audio_Colab_by_AIQUEST.ipynb`](https://colab.research.google.com/github/TeamAIQ/Colab-notebooks/blob/main/notebooks/MiniMax_H3_Turbo_INT8_Video_Audio_Colab_by_AIQUEST.ipynb) in Google Colab.
+  2. Select **Runtime → Change runtime type → H100 GPU** (or **A100 GPU**).
+  3. *(Optional)* Add a Hugging Face read token named `HF_TOKEN` in Colab's **🔑 Secrets** panel to avoid shared-IP download throttling.
+  4. In **Section 2 (Configuration)**, select `H3_VARIANT` (`"pdmd"` default for 4-step T2V/I2V/FLF2V; `"fused"` or `"official"` for Reference → Video + Voice Clone), optionally set `USE_GOOGLE_DRIVE = True` to persist the ~40 GB model cache on Google Drive, or set `SMOKE_TEST_MODE = True` for a fast ~1.6 s (`512×288`, 39 frames, 4 steps) validation pass.
+  5. Run **Sections 1–9** once to verify the GPU, install dependencies, cache checkpoints, and initialize the single-GPU engine.
+- **Generation Instructions:**
+  - **Text-to-Video + Stereo Audio:** Edit `PROMPT`, `SPOKEN_DIALOGUE`, `SOUND_EFFECTS`, and `BACKGROUND_MUSIC` in **Section 2**, then run **Section 10** → **Section 14 (Muxing)** → **Section 15 (Inline Preview)** → **Section 16 (Save/Download)** (or simply use **Runtime → Run all**).
+  - **Image-to-Video / First + Last Frame:** Provide `START_IMAGE_PATH` (and optional `END_IMAGE_PATH`) in **Section 2**—from `/content`, Google Drive, or interactively via `UPLOAD_START_OR_END_IMAGE = True` in **Section 11**—then run **Sections 11, 14, 15, and 16**.
+  - **Reference-Conditioned Video + Voice Clone:** Set `H3_VARIANT = "fused"` (or `"official"`) in **Section 2**, supply 1–3 reference images and an optional 2–15 s voice clip in **Section 12** (`UPLOAD_REFERENCE_IMAGES = True` or Drive/`/content` paths), then run **Sections 12, 14, 15, and 16**.
+  - **Interactive Web Studio *(optional)*:** Set `LAUNCH_GRADIO_UI = True` in **Section 2** (or call `launch_gradio_studio()` in **Section 9**) to start the non-blocking Gradio UI alongside notebook cells.
+- **Known Limitations:**
+  - Requires ~40–42 GB of free disk space (in `/content/h3_models` or Google Drive) for checkpoints.
+  - Reference → Video and Voice Cloning require a Ref2VA checkpoint (`H3_VARIANT = "fused"` or `"official"`); `"pdmd"` and `"dmad"` target Text, Start-Image, and First+Last-Frame generation.
+  - Voice reference cloning requires at least 2.0 seconds of audio and at least one reference image (`<Subject 1>`).
+  - MiniMax H3 Turbo checkpoints are CFG-distilled (`guidance_scale = 1.0`, `no_negative_prompt = True`); negative prompts do not steer generation.
+  - Long 1080p clips (`1920×1056`, 10–15 s) require an 80 GB GPU (**H100 80 GB** or **A100 80 GB**); use up to `720p (HD)` on **A100 40 GB**.
 
 ## Contributing
 
